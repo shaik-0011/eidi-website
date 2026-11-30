@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Celebrate Eid with a little surprise Eidi from Shaik Abdul Kalam.">
+  <title>Eidi Mubarak | Shaik Abdul Kalam</title>
+  <style>
+    :root{--gold:#e7c36b;--gold2:#a77b2b;--ink:#090909;--panel:#15130f;--muted:#c5bda9}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -10%,#3a2a12 0%,#15110b 35%,#080808 75%);color:#fff;font-family:Georgia,"Times New Roman",serif;min-height:100vh}
+    .wrap{width:min(100% - 32px,850px);margin:auto}
+    header{text-align:center;padding:38px 0 16px}
+    .moon{font-size:52px;filter:drop-shadow(0 0 18px #d8ac4b);line-height:1.2}
+    .eyebrow{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:14px 0}
+    h1{font-size:clamp(42px,9vw,76px);line-height:.98;margin:8px 0;color:var(--gold);text-shadow:0 3px 28px #9b6d2a55;font-weight:500}
+    .subtitle{font:15px/1.7 Arial,sans-serif;color:#e8dfca;max-width:550px;margin:18px auto}
+    .rule{height:1px;width:100px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:25px auto}
+    .card{background:linear-gradient(145deg,#1b1914,#0f0e0c);border:1px solid #8c692e;border-radius:22px;padding:clamp(22px,5vw,42px);box-shadow:0 20px 70px #0009,inset 0 0 35px #d6a94a08;text-align:center;position:relative;overflow:hidden}
+    .card:before,.card:after{content:"✦";position:absolute;color:#b78b3c66;font-size:24px}
+    .card:before{top:18px;left:20px}.card:after{right:20px;bottom:18px}
+    .greeting{font-size:clamp(23px,5vw,34px);color:#f7e5b5;margin:0 0 10px}
+    .from{font:14px/1.7 Arial,sans-serif;color:var(--muted)}
+    .gift{width:112px;height:112px;margin:28px auto 18px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);background:radial-gradient(circle,#62491c,#17120a 70%);box-shadow:0 0 35px #c18d3040;font-size:48px}
+    button,.share{border:0;border-radius:999px;background:linear-gradient(110deg,#f1d88f,#bd8d37);color:#171107;padding:15px 25px;font:bold 14px Arial,sans-serif;letter-spacing:.04em;cursor:pointer;box-shadow:0 8px 25px #c4933a35;transition:transform .2s,filter .2s;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:9px}
+    button:hover,.share:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    button:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:4px}
+    #reveal{display:none;margin:22px auto 0;padding:20px;border:1px dashed #bd9146;border-radius:15px;max-width:440px;background:#0b0a08}
+    #reveal.show{display:block;animation:pop .35s ease}
+    #reveal strong{display:block;font-size:30px;color:var(--gold);margin:8px}
+    @keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+    .note{font:13px/1.7 Arial,sans-serif;color:#cfc5b1;margin:22px auto 0;max-width:500px}
+    .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:25px}
+    .share{background:transparent;color:var(--gold);border:1px solid #987333;box-shadow:none}
+    .info{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 40px}
+    .info div{border:1px solid #49391d;background:#100e0a;border-radius:14px;padding:16px 10px;text-align:center}
+    .info b{display:block;color:var(--gold);font-size:20px;margin-bottom:6px}
+    .info span{font:11px Arial,sans-serif;color:var(--muted)}
+    footer{text-align:center;padding:10px 0 35px;font:12px/1.8 Arial,sans-serif;color:#928875}
+    footer strong{color:var(--gold);font-weight:500}
+    .spark{color:var(--gold)}
+    @media(max-width:520px){header{padding-top:26px}.info{grid-template-columns:1fr;gap:8px}.info div{padding:12px}.actions>*{width:100%}.moon{font-size:44px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="moon" aria-hidden="true">☾</div>
+      <p class="eyebrow">A celebration of joy, love & generosity</p>
+      <h1>Eid Mubarak</h1>
+      <p class="subtitle">May your home be filled with happiness, your heart with peace, and your days with countless blessings.</p>
+      <div class="rule"></div>
+    </header>
+
+    <section class="card" aria-labelledby="gift-title">
+      <p class="eyebrow">A little Eid surprise for you</p>
+      <h2 class="greeting" id="gift-title">Your Eidi is waiting!</h2>
+      <p class="from">With warm wishes from <strong>Shaik Abdul Kalam</strong></p>
+      <div class="gift" aria-hidden="true">🎁</div>
+      <button id="revealBtn" type="button">✨ Reveal your Eidi</button>
+      <div id="reveal" aria-live="polite">
+        <span class="spark">✦ A special Eid wish for you ✦</span>
+        <strong>Eid Mubarak!</strong>
+        <p class="note">May Allah bless you with good health, success and happiness. Your Eidi is shared personally by Shaik Abdul Kalam.</p>
+      </div>
+      <p class="note">Want to send your Eid wishes or ask about your Eidi? Send a message directly on WhatsApp.</p>
+      <div class="actions">
+        <a class="share" id="whatsappBtn" href="#" target="_blank" rel="noopener">☏ WhatsApp Shaik Abdul Kalam</a>
+        <button class="share" id="shareBtn" type="button">↗ Share this website</button>
+      </div>
+    </section>
+
+    <section class="info" aria-label="Eid wishes">
+      <div><b>☾ Peace</b><span>May your heart find peace</span></div>
+      <div><b>✦ Happiness</b><span>May joy fill your home</span></div>
+      <div><b>♡ Blessings</b><span>May your year be blessed</span></div>
+    </section>
+    <footer>
+      Made with <span class="spark">♥</span> for family & friends<br>
+      <strong>Shaik Abdul Kalam</strong> · Eid Mubarak
+    </footer>
+  </main>
+  <script>
+    const revealBtn = document.getElementById('revealBtn');
+    const reveal = document.getElementById('reveal');
+    revealBtn.addEventListener('click', () => {
+      reveal.classList.add('show');
+      revealBtn.textContent = '✦ Eidi wish revealed';
+      revealBtn.disabled = true;
+      revealBtn.style.opacity = '.75';
+    });
+
+    const message = 'Eid Mubarak! 🌙✨ I am sharing my Eidi website with you. Open it for a special Eid wish: ' + window.location.href;
+    document.getElementById('whatsappBtn').href =
+      'https://wa.me/?text=' + encodeURIComponent('Assalamu Alaikum! 🌙 Eid Mubarak! I would like to ask you about my Eidi. — ' + window.location.href);
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      const shareData = {title:'Eid Mubarak | Shaik Abdul Kalam', text:'A special Eid wish for you 🌙✨', url:window.location.href};
+      if (navigator.share) {
+        try { await navigator.share(shareData); } catch (e) {}
+      } else if (navigator.clipboard) {
+        try {
+          await navigator.clipboard.writeText(message);
+          document.getElementById('shareBtn').textContent = '✓ Link copied!';
+        } catch (e) { window.prompt('Copy this website link:', window.location.href); }
+      } else {
+        window.prompt('Copy this website link:', window.location.href);
+      }
+    });
+  </script>
+</body>
+</html>
